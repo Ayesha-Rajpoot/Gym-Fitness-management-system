@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Sanctuary | Premium Fitness Management</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">IRON<span>SANCTUARY</span></a>
+            <nav class="nav-links" id="nav-menu">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#plans">Plans</a>
+                <a href="#trainers">Trainers</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-buttons">
+                <a href="#plans" class="btn btn-primary">Join Now</a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h2 class="reveal">ELEVATE YOUR LIMITS</h2>
+                <h1 class="reveal delay-1">TRANSFORM YOUR <span>BODY</span></h1>
+                <p class="reveal delay-2">Premium fitness experience with world-class trainers and cutting-edge
+                    equipment. Join the sanctuary where champions are forged.</p>
+                <div class="hero-btns reveal delay-3">
+                    <a href="#plans" class="btn btn-glow">Get Started</a>
+                    <a href="#programs" class="btn btn-outline">View Programs</a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-img reveal">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop"
+                            alt="Modern Gym Interior" id="about-img-placeholder">
+                        <div class="exp-box">
+                            <h3>10+</h3>
+                            <p>Years of Excellence</p>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h4 class="sub-title">Who We Are</h4>
+                        <h2 class="section-title">WE ARE THE PREMIER <span>FITNESS DESTINATION</span></h2>
+                        <p>Iron Sanctuary is not just a gym; it's a movement. We provide an environment that inspires
+                            excellence, equipped with the latest technology and led by industry experts. Whether you're
+                            a beginner or a pro athlete, our community supports your journey to peak performance.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-check-circle"></i> 24/7 Access for Members</li>
+                            <li><i class="fas fa-check-circle"></i> Certified Personal Trainers</li>
+                            <li><i class="fas fa-check-circle"></i> State-of-the-Art Equipment</li>
+                            <li><i class="fas fa-check-circle"></i> Luxury Locker Rooms & Spa</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workout Programs Section -->
+        <section id="programs" class="programs section bg-alt">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Our Programs</h4>
+                    <h2 class="section-title">LEVEL UP YOUR <span>TRAINING</span></h2>
+                </div>
+                <div class="program-grid">
+                    <div class="program-card reveal">
+                        <div class="icon-box"><i class="fas fa-dumbbell"></i></div>
+                        <h3>Weight Training</h3>
+                        <p>Build explosive strength and lean muscle mass with our advanced free weights and machines.
+                        </p>
+                        <a href="javascript:void(0)" class="read-more" data-modal="weight">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="program-card reveal delay-1">
+                        <div class="icon-box"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Cardio Training</h3>
+                        <p>Boost your endurance and heart health with our high-tech cardio zone and rhythmic classes.
+                        </p>
+                        <a href="javascript:void(0)" class="read-more" data-modal="cardio">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="program-card reveal delay-2">
+                        <div class="icon-box"><i class="fas fa-yin-yang"></i></div>
+                        <h3>Yoga & Flex</h3>
+                        <p>Improve flexibility and find inner peace with our specialized yoga and mobility sessions.</p>
+                        <a href="javascript:void(0)" class="read-more" data-modal="yoga">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="program-card reveal delay-3">
+                        <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                        <h3>Strength & HIIT</h3>
+                        <p>Intense high-intensity interval training designed to torch calories and build endurance.</p>
+                        <a href="javascript:void(0)" class="read-more" data-modal="hiit">Learn More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Plans Section -->
+        <section id="plans" class="plans section">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Pricing Plans</h4>
+                    <h2 class="section-title">CHOOSE YOUR <span>CHALLENGE</span></h2>
+                </div>
+                <div class="plans-grid">
+                    <div class="plan-card reveal">
+                        <h3>Monthly</h3>
+                        <div class="price">$49<span>/mo</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Standard Equipment</li>
+                            <li><i class="fas fa-check"></i> Group Classes</li>
+                            <li><i class="fas fa-times"></i> Personal Trainer</li>
+                            <li><i class="fas fa-times"></i> Spa Access</li>
+                        </ul>
+                        <a href="javascript:void(0)" class="btn btn-outline" data-plan="Monthly">Select Plan</a>
+                    </div>
+                    <div class="plan-card reveal delay-1">
+                        <h3>3 Months</h3>
+                        <div class="price">$129<span>/3mo</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Standard Equipment</li>
+                            <li><i class="fas fa-check"></i> Group Classes</li>
+                            <li><i class="fas fa-check"></i> 1 Session PT</li>
+                            <li><i class="fas fa-times"></i> Spa Access</li>
+                        </ul>
+                        <a href="javascript:void(0)" class="btn btn-outline" data-plan="3 Months">Select Plan</a>
+                    </div>
+                    <div class="plan-card featured reveal delay-2">
+                        <div class="badge">Popular</div>
+                        <h3>6 Months</h3>
+                        <div class="price">$229<span>/6mo</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Premium Equipment</li>
+                            <li><i class="fas fa-check"></i> All Classes</li>
+                            <li><i class="fas fa-check"></i> 3 Sessions PT</li>
+                            <li><i class="fas fa-check"></i> Spa Access</li>
+                        </ul>
+                        <a href="javascript:void(0)" class="btn btn-glow" data-plan="6 Months">Select Plan</a>
+                    </div>
+                    <div class="plan-card reveal delay-3">
+                        <h3>Yearly</h3>
+                        <div class="price">$399<span>/yr</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Full Access</li>
+                            <li><i class="fas fa-check"></i> All Classes</li>
+                            <li><i class="fas fa-check"></i> Unlimited PT</li>
+                            <li><i class="fas fa-check"></i> VIP Lounge</li>
+                        </ul>
+                        <a href="javascript:void(0)" class="btn btn-outline" data-plan="Yearly">Select Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trainers Section -->
+        <section id="trainers" class="trainers section bg-alt">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Expert Team</h4>
+                    <h2 class="section-title">MEET OUR <span>TRAINERS</span></h2>
+                </div>
+                <div class="trainer-grid">
+                    <div class="trainer-card reveal">
+                        <div class="trainer-img">
+                            <img src="trainer_1.png" alt="Trainer 1" id="trainer-1-img"
+                                onerror="this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop'">
+                            <div class="trainer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h3>Marcus Thorne</h3>
+                            <p>Bodybuilding Expert</p>
+                            <span>8 Years Exp.</span>
+                        </div>
+                    </div>
+                    <div class="trainer-card reveal delay-1">
+                        <div class="trainer-img">
+                            <img src="trainer_2.png" alt="Trainer 2" id="trainer-2-img"
+                                onerror="this.src='https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=800&auto=format&fit=crop'">
+                            <div class="trainer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h3>Elena Vance</h3>
+                            <p>Yoga & Mobility</p>
+                            <span>6 Years Exp.</span>
+                        </div>
+                    </div>
+                    <div class="trainer-card reveal delay-2">
+                        <div class="trainer-img">
+                            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=800&auto=format&fit=crop"
+                                alt="Trainer 3">
+                            <div class="trainer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h3>David Chen</h3>
+                            <p>HIIT Specialist</p>
+                            <span>5 Years Exp.</span>
+                        </div>
+                    </div>
+                    <div class="trainer-card reveal delay-3">
+                        <div class="trainer-img">
+                            <img src="https://images.unsplash.com/photo-1571019623531-f3c559286821?q=80&w=800&auto=format&fit=crop"
+                                alt="Trainer 4">
+                            <div class="trainer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h3>Sarah Miller</h3>
+                            <p>Strength Coach</p>
+                            <span>7 Years Exp.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="schedule section">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Weekly Table</h4>
+                    <h2 class="section-title">CLASS <span>SCHEDULE</span></h2>
+                </div>
+                <div class="schedule-table-wrapper reveal">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Mon</th>
+                                <th>Tue</th>
+                                <th>Wed</th>
+                                <th>Thu</th>
+                                <th>Fri</th>
+                                <th>Sat</th>
+                                <th>Sun</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>06:00 AM</td>
+                                <td><span class="cls cardio">Cardio</span></td>
+                                <td><span class="cls yoga">Yoga</span></td>
+                                <td><span class="cls cardio">Cardio</span></td>
+                                <td><span class="cls h_h">HIIT</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td>Rest</td>
+                            </tr>
+                            <tr>
+                                <td>10:00 AM</td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls h_h">HIIT</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls yoga">Yoga</span></td>
+                                <td>Open Gym</td>
+                                <td>Rest</td>
+                            </tr>
+                            <tr>
+                                <td>05:00 PM</td>
+                                <td><span class="cls h_h">HIIT</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls yoga">Yoga</span></td>
+                                <td><span class="cls h_h">HIIT</span></td>
+                                <td><span class="cls cardio">Cardio</span></td>
+                                <td>Open Gym</td>
+                                <td>Rest</td>
+                            </tr>
+                            <tr>
+                                <td>08:00 PM</td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls cardio">Cardio</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls strength">Power</span></td>
+                                <td><span class="cls yoga">Yoga</span></td>
+                                <td>Rest</td>
+                                <td>Rest</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery section bg-alt">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Visual Tour</h4>
+                    <h2 class="section-title">OUR <span>SANCTUARY</span></h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 1">
+                    </div>
+                    <div class="gallery-item reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 2">
+                    </div>
+                    <div class="gallery-item reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 3">
+                    </div>
+                    <div class="gallery-item reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1574673133379-31711200085a?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 4">
+                    </div>
+                    <div class="gallery-item reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 5">
+                    </div>
+                    <div class="gallery-item reveal delay-3">
+                        <img src="https://images.unsplash.com/photo-1518611012118-29fa113f5ec3?q=80&w=800&auto=format&fit=crop"
+                            alt="Gym 6">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="text-center">
+                    <h4 class="sub-title">Success Stories</h4>
+                    <h2 class="section-title">WHAT OUR <span>MEMBERS SAY</span></h2>
+                </div>
+                <div class="testimonial-slider reveal">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Joining Iron Sanctuary was the best decision of my life. Lost 20kg in 6 months and never
+                            felt stronger. The community is amazing!"</p>
+                        <div class="user-info">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Member">
+                            <div>
+                                <h4>Jason Bourne</h4>
+                                <span>Member for 1 Year</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More clones for slider visual -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-form reveal">
+                        <h4 class="sub-title">Get In Touch</h4>
+                        <h2 class="section-title">READY TO <span>BEGIN?</span></h2>
+                        <form id="gym-contact-form">
+                            <div class="form-group">
+                                <input type="text" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-glow w-100">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info reveal delay-1">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>123 Fitness Ave, Iron City, NYC 10001</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@ironsanctuary.com</p>
+                            </div>
+                        </div>
+                        <div class="map-placeholder">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.1583091352!2d-74.11976373946229!3d40.69766374859258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+                                width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">IRON<span>SANCTUARY</span></a>
+                    <p>Building champions since 2014. Join our community and push your limits beyond what you thought
+                        possible.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#plans">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get the latest fitness tips and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Iron Sanctuary. All rights reserved. Designed by Antigravity.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal System -->
+    <div id="gymModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
